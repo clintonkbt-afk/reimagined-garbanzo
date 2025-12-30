@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Global Trending Searches</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background: #0a66c2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #0a66c2;
+        }
+        .trends {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .donate {
+            background: #fff3cd;
+            border: 1px solid #ffeeba;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        footer {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+        .mpesa {
+            font-size: 22px;
+            font-weight: bold;
+            color: #0a66c2;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌍 Global Trending Searches</h1>
+    <p>Discover what the world is searching for right now</p>
+</header>
+
+<section>
+    <h2>🔥 Most Searched Topics (Updated Regularly)</h2>
+    <div class="trends">
+        <div class="card">Artificial Intelligence (AI)</div>
+        <div class="card">ChatGPT & AI Tools</div>
+        <div class="card">Bitcoin & Cryptocurrency</div>
+        <div class="card">World Cup & Major Sports</div>
+        <div class="card">iPhone & New Gadgets</div>
+        <div class="card">Global News & Conflicts</div>
+        <div class="card">Online Jobs & Freelancing</div>
+        <div class="card">Health & Fitness Trends</div>
+    </div>
+</section>
+
+<section>
+    <h2>📌 About This Website</h2>
+    <p>
+        This platform highlights the most searched topics across the world.
+        Data is sourced from public trend platforms and updated regularly.
+        The website is supported by voluntary contributions from viewers.
+    </p>
+</section>
+
+<section>
+    <h2>💖 Support This Website</h2>
+    <div class="donate">
+        <p>If you find this content useful, you can support this project.</p>
+        <p>Send support via <strong>M-Pesa</strong>:</p>
+        <p class="mpesa">📱 0745 605 585</p>
+        <p><em>Duration: 2025 – 2036 (10 Years)</em></p>
+        <p>Thank you for your support 🙏</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Global Trending Searches | Educational & Informational Use</p>
+</footer>
+
+</body>
+</html>
